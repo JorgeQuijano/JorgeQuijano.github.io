@@ -52,8 +52,8 @@
     "london-on-traffic-map": {
       "file": "snapshots/london-on-traffic-map.jpg",
       "sourceUrl": "https://jorgequijano.github.io/london-on-traffic-map/",
-      "sourceVersion": "2026-12-02T03:02:00.000Z",
-      "capturedAt": "2026-12-03T07:12:42.981Z"
+      "sourceVersion": "2027-01-01T15:09:00.000Z",
+      "capturedAt": "2027-01-01T19:49:33.472Z"
     },
     "lonradio": {
       "file": "snapshots/lonradio.jpg",
@@ -88,8 +88,8 @@
     "pl-connections": {
       "file": "snapshots/pl-connections.jpg",
       "sourceUrl": "https://jorgequijano.github.io/pl-connections/",
-      "sourceVersion": "2026-12-01T22:55:00.000Z",
-      "capturedAt": "2026-12-02T02:20:58.892Z"
+      "sourceVersion": "2027-01-01T13:00:00.000Z",
+      "capturedAt": "2027-01-01T19:49:37.689Z"
     },
     "sec10": {
       "file": "snapshots/sec10.jpg",
@@ -100,8 +100,8 @@
     "situation-index": {
       "file": "snapshots/situation-index.jpg",
       "sourceUrl": "https://jorgequijano.github.io/situation-index/",
-      "sourceVersion": "2026-12-31T07:06:00.000Z",
-      "capturedAt": "2026-12-31T14:35:45.318Z"
+      "sourceVersion": "2027-01-01T07:30:00.000Z",
+      "capturedAt": "2027-01-01T19:49:42.392Z"
     },
     "stroller": {
       "file": "snapshots/stroller.jpg",
@@ -136,8 +136,8 @@
     "canales-en-vivo": {
       "file": "snapshots/canales-en-vivo.jpg",
       "sourceUrl": "https://jorgequijano.github.io/canales-en-vivo/",
-      "sourceVersion": "2027-01-01T03:57:00.000Z",
-      "capturedAt": "2027-01-01T06:49:28.112Z"
+      "sourceVersion": "2027-01-01T12:35:00.000Z",
+      "capturedAt": "2027-01-01T19:49:26.764Z"
     }
   }
 }
